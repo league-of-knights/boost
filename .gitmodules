@@ -1,0 +1,27 @@
+[submodule "interprocess"]
+	path = interprocess
+	url = https://github.com/boostorg/interprocess
+[submodule "config"]
+	path = config
+	url = https://github.com/boostorg/config
+[submodule "assert"]
+	path = assert
+	url = https://github.com/boostorg/assert
+[submodule "type_traits"]
+	path = type_traits
+	url = https://github.com/boostorg/type_traits
+[submodule "move"]
+	path = move
+	url = https://github.com/boostorg/move
+[submodule "intrusive"]
+	path = intrusive
+	url = https://github.com/boostorg/intrusive
+[submodule "container"]
+	path = container
+	url = https://github.com/boostorg/container
+[submodule "winapi"]
+	path = winapi
+	url = https://github.com/boostorg/winapi
+[submodule "predef"]
+	path = predef
+	url = https://github.com/boostorg/predef
